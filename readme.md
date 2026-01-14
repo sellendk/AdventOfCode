@@ -1,5 +1,6 @@
 # Advent of Code
-Just a simple repo for myself documenting my Advent of Code journey.
+Just a simple repo for myself documenting my Advent of Code journey.  
+Originally started with the 2023 event and will try to solve all other years, too.  
 All solutions should work out of the box.
 
 ## Current Progress
